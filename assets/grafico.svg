@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" role="img" aria-label="Vencimentos da demo do ARA 566">
+<rect width="860" height="470" fill="#f7f0dc"/>
+<rect x="14" y="14" width="832" height="442" fill="none" stroke="#b09a63" stroke-width="2"/>
+<text x="44" y="54" font-family="Georgia,serif" font-size="26" fill="#3d2c17">ARA 566 — Cartórios &amp; Documentos</text>
+<text x="44" y="80" font-family="Georgia,serif" font-size="14" fill="#6b5836">Dias até o vencimento em 15/12/2026 · dados fictícios da demo · barra limitada a 720 dias</text>
+<text x="44" y="126" font-family="Georgia,serif" font-size="14" fill="#3d2c17">Certidão de casamento atualizada</text>
+<rect x="330" y="112" width="400" height="16" rx="3" fill="#e7dcc0"/>
+<text x="742" y="126" font-family="Georgia,serif" font-size="12" fill="#3d2c17">vencido há 270 dias</text>
+<text x="44" y="164" font-family="Georgia,serif" font-size="14" fill="#3d2c17">Procuração pública</text>
+<rect x="330" y="150" width="400" height="16" rx="3" fill="#e7dcc0"/>
+<rect x="330" y="150" width="27" height="16" rx="3" fill="#b07d2b"/>
+<text x="742" y="164" font-family="Georgia,serif" font-size="12" fill="#3d2c17">vence em 48 dias (01/02/2027)</text>
+<text x="44" y="202" font-family="Georgia,serif" font-size="14" fill="#3d2c17">Certidão de nascimento (2ª via)</text>
+<rect x="330" y="188" width="400" height="16" rx="3" fill="#e7dcc0"/>
+<rect x="330" y="188" width="32" height="16" rx="3" fill="#b07d2b"/>
+<text x="742" y="202" font-family="Georgia,serif" font-size="12" fill="#3d2c17">vence em 57 dias (10/02/2027)</text>
+<text x="44" y="240" font-family="Georgia,serif" font-size="14" fill="#3d2c17">CNH</text>
+<rect x="330" y="226" width="400" height="16" rx="3" fill="#e7dcc0"/>
+<rect x="330" y="226" width="400" height="16" rx="3" fill="#2e6b46"/>
+<text x="742" y="240" font-family="Georgia,serif" font-size="12" fill="#3d2c17">vence em 778 dias (31/01/2029)</text>
+<text x="44" y="278" font-family="Georgia,serif" font-size="14" fill="#3d2c17">Passaporte</text>
+<rect x="330" y="264" width="400" height="16" rx="3" fill="#e7dcc0"/>
+<rect x="330" y="264" width="400" height="16" rx="3" fill="#2e6b46"/>
+<text x="742" y="278" font-family="Georgia,serif" font-size="12" fill="#3d2c17">vence em 1643 dias (15/06/2031)</text>
+<text x="44" y="316" font-family="Georgia,serif" font-size="14" fill="#3d2c17">Escritura do imóvel</text>
+<rect x="330" y="302" width="400" height="16" rx="3" fill="#e7dcc0"/>
+<rect x="330" y="302" width="400" height="16" rx="3" fill="#8a7a5c"/>
+<text x="742" y="316" font-family="Georgia,serif" font-size="12" fill="#3d2c17">sem vencimento</text>
+<text x="44" y="348" font-family="Georgia,serif" font-size="14" fill="#3d2c17">Pedidos: 5 registrados · 1 atrasado(s) · a pagar registrado no livro</text>
+<text x="44" y="440" font-family="Georgia,serif" font-size="12" fill="#6b5836">Não substitui cartório nem assessoria jurídica. Gráfico gerado pelo próprio ARA 566 (comando grafico).</text>
+</svg>
